@@ -30,7 +30,7 @@ I care about maintainable component architecture, predictable state, and shippin
 | Area | Tools |
 |---|---|
 | **Frontend** | React.js, Angular, Redux Toolkit, TypeScript, JavaScript (ES6+), Vue.js |
-| **UI** | Material UI, Bootstrap, SCSS, HTML5, CSS3, Tailwind Css, responsive design |
+| **UI** | Material UI, Bootstrap, SCSS, HTML5, CSS3, Tailwind Css, Responsive design |
 | **Backend** | Node.js, Express, MongoDB, REST APIs, JWT auth, Socket.IO |
 | **AI / LLM** | Gemini API, function-calling, prompt engineering, API orchestration |
 | **Tooling** | Git, GitHub, Postman, Figma, Netlify |
@@ -77,7 +77,7 @@ Single-page ordering app with real-time order updates over Socket.IO and a mobil
 ## Experience
 
 **Frontend Developer** · Bex Technologies Pvt Ltd · Dec 2023 – Present
-React and Angular applications: admin panels, e-commerce, web view apps, payment integrations and LLM-powered features.
+React and Angular applications: admin panels, e-commerce, web view apps, payment integrations, third party services integration and LLM-powered features.
 
 ---
 
