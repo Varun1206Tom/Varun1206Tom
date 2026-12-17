@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=170&section=header&text=Varun%20Jangale&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Frontend%20Engineer%20%C2%B7%20React%20%C2%B7%20JavaScript%20%C2%B7%20TypScript%20%C2%B7%20AI-integrated%20web%20apps&descSize=16&descAlignY=62" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=170&section=header&text=Varun%20Jangale&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Frontend%20Engineer%20%C2%B7%20React%20%C2%B7%20JavaScript%20%C2%B7%20TypeScript%20%C2%B7%20AI-integrated%20web%20apps&descSize=16&descAlignY=62" width="100%" />
 </p>
 
 <p align="center">
@@ -19,8 +19,10 @@ I care about maintainable component architecture, predictable state, and shippin
 
 - Component-driven UIs with reusable, typed building blocks
 - State and data layers with Redux Toolkit and REST APIs
+- User-specific, component-level access permissions (view, add, edit, delete or hide)
+- Data-heavy screens: search and reports optimized for 1 lakh+ users with debounce and server-side pagination
 - Real-time features with Socket.IO
-- Payment gateway integrations: Razorpay, Cashfree, CCAvenue
+- Payment gateway integrations: Razorpay, Cashfree, CCAvenue, with a webhook fallback for reliable order creation
 - LLM features: function-calling schemas, response parsing, fallback flows
 
 ---
@@ -30,7 +32,7 @@ I care about maintainable component architecture, predictable state, and shippin
 | Area | Tools |
 |---|---|
 | **Frontend** | React.js, Angular, Redux Toolkit, TypeScript, JavaScript (ES6+), Vue.js |
-| **UI** | Material UI, Bootstrap, SCSS, HTML5, CSS3, Tailwind Css, Responsive design |
+| **UI** | Material UI, Bootstrap, SCSS, HTML5, CSS3, Tailwind CSS, Chart.js, Responsive design |
 | **Backend** | Node.js, Express, MongoDB, REST APIs, JWT auth, Socket.IO |
 | **AI / LLM** | Gemini API, function-calling, prompt engineering, API orchestration |
 | **Tooling** | Git, GitHub, Postman, Figma, Netlify |
@@ -51,11 +53,20 @@ Reads job posts from Gmail, scores them against a profile with Gemini, drafts a 
 
 ### Xpanse Admin Platform · AI Chatbot
 Gemini-powered chatbot inside a production admin panel for internal workflows.
-- Multi-step API orchestration with function-calling schemas
+- 20+ function-calling tools with multi-step API orchestration
 - Context-aware conversations and response parsing inside existing flows
 - Error handling and fallback paths for unpredictable model output
 
 `React.js` `Gemini API` `REST APIs`
+
+### Xpanse Admin Panel · Permissions, Reports and Catalog
+Production admin panel with user-specific, component-level permissions: admins grant each user view, add, edit or delete access, or hide a component entirely.
+- Multi-outlet reporting suite with background job queuing, a polling download manager and Excel exports
+- Search and reports optimized for 1 lakh+ users with debounce and server-side pagination
+- Coupon management with Excel upload and user allocation, plus product and catalog management with a Live Product Builder
+- Chart.js outlet dashboards with health scores and stock alerts
+
+`React.js` `Redux Toolkit` `CoreUI` `Chart.js` `REST APIs`
 
 ### E-Commerce Web App
 Scalable React storefront with coupon and pricing logic, checkout flows and secure payment gateway integrations. Fully responsive.
@@ -63,7 +74,7 @@ Scalable React storefront with coupon and pricing logic, checkout flows and secu
 `React.js` `Redux Toolkit` `Razorpay` `Cashfree` `CCAvenue`
 
 ### Admin Dashboards
-Angular and React dashboards with data tables, filters, charts, role-based access and JWT refresh-token auth, tuned for performance.
+Angular and React dashboards with data tables, filters, charts, user-specific access permissions and JWT refresh-token auth, tuned for performance.
 
 `Angular` `React.js` `Material UI` `JWT`
 
@@ -77,7 +88,7 @@ Single-page ordering app with real-time order updates over Socket.IO and a mobil
 ## Experience
 
 **Frontend Developer** · Bex Technologies Pvt Ltd · Dec 2023 – Present
-React and Angular applications: admin panels, e-commerce, web view apps, payment integrations, third party services integration and LLM-powered features.
+React and Angular applications: admin panels with user-specific permissions, e-commerce, web view apps, payment integrations, reporting and data-heavy screens, third party services integration and LLM-powered features.
 
 ---
 
