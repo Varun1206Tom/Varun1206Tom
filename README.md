@@ -13,7 +13,7 @@
 
 ## About
 
-Frontend engineer with **3 years of production experience** at Bex Technologies, building admin platforms, e-commerce flows and real-time apps in **React** and **Angular**.
+Frontend engineer with **3+ years of production experience** at Bex Technologies, building admin platforms, e-commerce flows and real-time apps in **React** and **Angular**.
 
 I care about maintainable component architecture, predictable state, and shipping UIs that hold up in production. Recently I've been integrating **LLMs (Gemini) with multi-step function-calling** into existing product workflows.
 
